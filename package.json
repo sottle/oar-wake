@@ -1,0 +1,43 @@
+{
+  "name": "oar-wake",
+  "version": "0.1.0",
+  "description": "Read-only session history & transcript reader companion for @botiverse/oar across all 14 OAR agent runtimes.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "oar",
+    "agent",
+    "session-history",
+    "transcript",
+    "claude-code",
+    "codex",
+    "kimi",
+    "opencode",
+    "pi"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sottle/oar-wake.git"
+  },
+  "homepage": "https://github.com/sottle/oar-wake#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
