@@ -1,5 +1,5 @@
 {
-  "name": "oar-wake",
+  "name": "@sottle/oar-wake",
   "version": "0.1.0",
   "description": "Read-only session history & transcript reader companion for @botiverse/oar across all 14 OAR agent runtimes.",
   "type": "module",
@@ -32,7 +32,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sottle/oar-wake.git"
+    "url": "git+https://github.com/sottle/oar-wake.git"
   },
   "homepage": "https://github.com/sottle/oar-wake#readme",
   "publishConfig": {

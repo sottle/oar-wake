@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: bun install --frozen-lockfile || bun install
+      - run: bun run build
+      - run: bun run typecheck
+      - run: bun test
+      - name: Verify plain Node.js ESM import
+        run: node --input-type=module -e 'import { defaultWakes } from "./dist/index.js"; if (defaultWakes.list().length !== 14) process.exit(1);'

@@ -1,4 +1,4 @@
-# oar-wake
+# `@sottle/oar-wake`
 
 Read-only session history & normalized transcript companion for `@botiverse/oar`.
 
@@ -32,10 +32,18 @@ Read-only session history & normalized transcript companion for `@botiverse/oar`
 
 *\* `cursor` and `grok` default to `unsupported` because they do not guarantee a stable local plaintext store, but will read local transcript files if the directory is present on disk.*
 
+## Install
+
+```bash
+npm install @sottle/oar-wake
+# or
+bun add @sottle/oar-wake
+```
+
 ## Usage
 
 ```ts
-import { defaultWakes, listWakes, readWake } from "oar-wake";
+import { defaultWakes, listWakes, readWake } from "@sottle/oar-wake";
 
 // Inspect runtime capabilities and local store availability
 const runtimes = defaultWakes.describe();
