@@ -63,7 +63,7 @@ export interface ListWakesOptions {
   /** Exclude automated/headless JSON batch prompts (default: true). */
   readonly excludeAutomated?: boolean;
   /** Optional environment override for testing or shell-captured env. */
-  readonly env?: NodeJS.ProcessEnv;
+  readonly env?: Readonly<Record<string, string | undefined>>;
   /** Optional home directory override for testing. */
   readonly homeDir?: string;
 }
@@ -76,7 +76,7 @@ export interface ReadWakeOptions {
   /** Maximum normalized messages to return (default: 120). */
   readonly maxMessages?: number;
   /** Optional environment override. */
-  readonly env?: NodeJS.ProcessEnv;
+  readonly env?: Readonly<Record<string, string | undefined>>;
   /** Optional home directory override. */
   readonly homeDir?: string;
 }
