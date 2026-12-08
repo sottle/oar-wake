@@ -98,7 +98,6 @@ export const piWakeAdapter: WakeAdapter = {
   id: "pi",
   displayName: "Pi",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

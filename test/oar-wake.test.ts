@@ -60,7 +60,7 @@ describe("oar-wake standalone package", () => {
     ).toBe(false);
   });
 
-  test("Tier 1: Claude Code JSONL list, read, automated exclusion, and redaction", async () => {
+  test("Claude Code JSONL list, read, automated exclusion, and redaction", async () => {
     const home = makeTempHome();
     try {
       const realSession = path.join(home, ".claude", "projects", "-Users-dev-sottle", "sess-claude-1.jsonl");
@@ -157,7 +157,7 @@ describe("oar-wake standalone package", () => {
     }
   });
 
-  test("Tier 1: Codex, Pi, Antigravity, Kimi, and OpenCode fixtures parse cleanly", async () => {
+  test("Codex, Pi, Antigravity, Kimi, and OpenCode fixtures parse cleanly", async () => {
     const home = makeTempHome();
     try {
       // 1. Codex
@@ -301,10 +301,10 @@ describe("oar-wake standalone package", () => {
     }
   });
 
-  test("Tier 2 local store adapters & Tier 3 honest unsupported contract", async () => {
+  test("Generic local store adapters & unsupported runtime contract", async () => {
     const home = makeTempHome();
     try {
-      // Tier 2: Factory Droid
+      // Local store adapter: Factory Droid
       writeFileRecursive(
         path.join(home, ".factory", "sessions", "droid-1.json"),
         JSON.stringify({
@@ -324,7 +324,7 @@ describe("oar-wake standalone package", () => {
         expect(droid.value[0].resumeCommand).toBe("droid --resume droid-1");
       }
 
-      // Tier 3: Devin honestly reports unsupported
+      // Remote-only runtime: Devin honestly reports unsupported
       const devin = await listWakes("devin", { homeDir: home });
       expect(devin.kind).toBe("unsupported");
       if (devin.kind === "unsupported") {

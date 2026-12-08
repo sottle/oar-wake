@@ -126,7 +126,6 @@ export const codexWakeAdapter: WakeAdapter = {
   id: "codex",
   displayName: "Codex",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

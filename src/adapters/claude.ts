@@ -97,7 +97,6 @@ export const claudeWakeAdapter: WakeAdapter = {
   id: "claude",
   displayName: "Claude Code",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

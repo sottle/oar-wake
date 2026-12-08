@@ -135,7 +135,6 @@ export function createLocalStoreAdapter(config: LocalStoreAdapterConfig): WakeAd
     id: config.id,
     displayName: config.displayName,
     capabilities: {
-      tier: "tier2",
       strategy: "filesystem",
       list: true,
       read: true,
@@ -223,7 +222,6 @@ export function createLocalOrUnsupportedAdapter(config: {
     id: config.id,
     displayName: config.displayName,
     capabilities: {
-      tier: "tier3",
       strategy: "unsupported",
       list: false,
       read: false,

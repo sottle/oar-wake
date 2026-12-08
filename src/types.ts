@@ -14,12 +14,9 @@ export type KnownWakeRuntimeId =
   | "qoder"
   | "qwen";
 
-export type WakeSupportTier = "tier1" | "tier2" | "tier3";
-
 export type WakeReadStrategy = "filesystem" | "cli-export" | "unsupported";
 
 export interface WakeCapabilities {
-  readonly tier: WakeSupportTier;
   readonly strategy: WakeReadStrategy;
   readonly list: boolean;
   readonly read: boolean;

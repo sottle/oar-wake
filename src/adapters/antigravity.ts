@@ -136,7 +136,6 @@ export const antigravityWakeAdapter: WakeAdapter = {
   id: "antigravity",
   displayName: "Antigravity",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

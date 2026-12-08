@@ -177,7 +177,6 @@ export const kimiWakeAdapter: WakeAdapter = {
   id: "kimi",
   displayName: "Kimi Code",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

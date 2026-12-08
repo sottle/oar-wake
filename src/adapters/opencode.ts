@@ -185,7 +185,6 @@ export const opencodeWakeAdapter: WakeAdapter = {
   id: "opencode",
   displayName: "OpenCode",
   capabilities: {
-    tier: "tier1",
     strategy: "filesystem",
     list: true,
     read: true,

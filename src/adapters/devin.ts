@@ -6,7 +6,6 @@ export const devinWakeAdapter: WakeAdapter = {
   id: "devin",
   displayName: "Devin",
   capabilities: {
-    tier: "tier3",
     strategy: "unsupported",
     list: false,
     read: false,
