@@ -1,5 +1,10 @@
 # `@sottle/oar-wake`
 
+[![npm version](https://img.shields.io/npm/v/@sottle/oar-wake)](https://www.npmjs.com/package/@sottle/oar-wake)
+[![CI](https://img.shields.io/github/actions/workflow/status/sottle/oar-wake/ci.yml?branch=main&label=CI)](https://github.com/sottle/oar-wake/actions/workflows/ci.yml)
+[![node](https://img.shields.io/node/v/@sottle/oar-wake)](https://github.com/sottle/oar-wake/blob/main/package.json)
+[![license](https://img.shields.io/npm/l/@sottle/oar-wake)](https://github.com/sottle/oar-wake/blob/main/LICENSE)
+
 Read-only session history & normalized transcript companion for `@botiverse/oar`.
 
 > `oar` drives an agent's voyage; `oar-wake` reads the trail left behind.
